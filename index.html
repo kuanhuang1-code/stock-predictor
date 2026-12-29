@@ -48,29 +48,29 @@
     <div class="container">
         <h1>📈 CHYM Stock Predictor</h1>
         <p class="subtitle">LSTM + Attention Model | Your Position: 26,000 shares</p>
-        <p class="update-time">Last updated: 2026-12-28 23:43 UTC</p>
+        <p class="update-time">Last updated: 2026-12-29 21:07 UTC</p>
         
         <div class="stats">
             <div class="stat-card">
                 <div class="stat-label">Current Price</div>
-                <div class="stat-value">$33.66</div>
+                <div class="stat-value">$32.25</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">Position Value</div>
-                <div class="stat-value">$875,160</div>
+                <div class="stat-value">$838,500</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">Best Predicted</div>
-                <div class="stat-value">$33.75</div>
+                <div class="stat-value">$32.24</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">Potential P/L</div>
-                <div class="stat-value positive">$+2,416</div>
+                <div class="stat-value negative">$-338</div>
             </div>
         </div>
         
-        <div class="recommendation positive">
-            🎯 Best Sell Day: Day 7 @ $33.75 → Profit: $+2,416
+        <div class="recommendation negative">
+            ⚠️ Model predicts decline - consider holding or selling soon
         </div>
         
         <div class="chart-container">
@@ -92,52 +92,52 @@
                 
         <tr>
             <td>Day 1</td>
-            <td>$33.68</td>
-            <td class="positive">+0.06%</td>
-            <td>$875,681</td>
-            <td class="positive">$+521</td>
+            <td>$32.24</td>
+            <td class="negative">-0.04%</td>
+            <td>$838,162</td>
+            <td class="negative">$-338</td>
         </tr>
         <tr>
             <td>Day 2</td>
-            <td>$33.70</td>
-            <td class="positive">+0.05%</td>
-            <td>$876,133</td>
-            <td class="positive">$+973</td>
+            <td>$32.22</td>
+            <td class="negative">-0.05%</td>
+            <td>$837,770</td>
+            <td class="negative">$-730</td>
         </tr>
         <tr>
             <td>Day 3</td>
-            <td>$33.71</td>
-            <td class="positive">+0.05%</td>
-            <td>$876,528</td>
-            <td class="positive">$+1,368</td>
+            <td>$32.20</td>
+            <td class="negative">-0.07%</td>
+            <td>$837,163</td>
+            <td class="negative">$-1,337</td>
         </tr>
         <tr>
             <td>Day 4</td>
-            <td>$33.72</td>
-            <td class="positive">+0.04%</td>
-            <td>$876,848</td>
-            <td class="positive">$+1,688</td>
+            <td>$32.17</td>
+            <td class="negative">-0.09%</td>
+            <td>$836,416</td>
+            <td class="negative">$-2,084</td>
         </tr>
         <tr>
             <td>Day 5</td>
-            <td>$33.74</td>
-            <td class="positive">+0.03%</td>
-            <td>$877,134</td>
-            <td class="positive">$+1,974</td>
+            <td>$32.13</td>
+            <td class="negative">-0.11%</td>
+            <td>$835,487</td>
+            <td class="negative">$-3,013</td>
         </tr>
         <tr>
             <td>Day 6</td>
-            <td>$33.74</td>
-            <td class="positive">+0.03%</td>
-            <td>$877,359</td>
-            <td class="positive">$+2,199</td>
+            <td>$32.09</td>
+            <td class="negative">-0.13%</td>
+            <td>$834,405</td>
+            <td class="negative">$-4,095</td>
         </tr>
         <tr>
             <td>Day 7</td>
-            <td>$33.75</td>
-            <td class="positive">+0.02%</td>
-            <td>$877,576</td>
-            <td class="positive">$+2,416</td>
+            <td>$32.05</td>
+            <td class="negative">-0.15%</td>
+            <td>$833,171</td>
+            <td class="negative">$-5,329</td>
         </tr>
             </tbody>
         </table>
@@ -153,17 +153,17 @@
         new Chart(ctx, {
             type: 'line',
             data: {
-                labels: ["2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03", "2027-01-04"],
+                labels: ["2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03", "2027-01-04", "2027-01-05"],
                 datasets: [{
                     label: 'Historical Price',
-                    data: [33.54999923706055, 34.290000915527344, 32.970001220703125, 32.220001220703125, 30.850000381469727, 30.34000015258789, 31.969999313354492, 32.84000015258789, 33.029998779296875, 33.650001525878906, 33.65999984741211, 34.33000183105469, 34.849998474121094, 35.5099983215332, 35.2400016784668, 36.130001068115234, 36.15999984741211, 36.7400016784668, 33.43000030517578, 33.84000015258789, 33.63999938964844, 33.34000015258789, 33.84000015258789, 34.209999084472656, 33.97999954223633, 33.2400016784668, 33.27000045776367, 33.92499923706055, 34.005001068115234, 33.65999984741211, null, null, null, null, null, null, null],
+                    data: [34.290000915527344, 32.970001220703125, 32.220001220703125, 30.850000381469727, 30.34000015258789, 31.969999313354492, 32.84000015258789, 33.029998779296875, 33.650001525878906, 33.65999984741211, 34.33000183105469, 34.849998474121094, 35.5099983215332, 35.2400016784668, 36.130001068115234, 36.15999984741211, 36.7400016784668, 33.43000030517578, 33.84000015258789, 33.63999938964844, 33.34000015258789, 33.84000015258789, 34.209999084472656, 33.97999954223633, 33.2400016784668, 33.27000045776367, 33.92499923706055, 34.005001068115234, 33.65999984741211, 32.25, null, null, null, null, null, null, null],
                     borderColor: '#4fc3f7',
                     backgroundColor: 'rgba(79, 195, 247, 0.1)',
                     fill: true,
                     tension: 0.1
                 }, {
                     label: 'Predicted Price',
-                    data: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 33.65999984741211, 33.68004998063893, 33.69741951456227, 33.71260771230567, 33.724936306665, 33.73593265125808, 33.744563334676045, 33.752940032582785],
+                    data: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 32.25, 32.23701916728169, 32.221919487722296, 32.198568763815445, 32.169856327995745, 32.13413165147737, 32.09248849246934, 32.04502107651788],
                     borderColor: '#ff7043',
                     borderDash: [5, 5],
                     pointBackgroundColor: '#ff7043',
